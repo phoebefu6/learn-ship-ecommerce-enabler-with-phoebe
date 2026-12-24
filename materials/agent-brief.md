@@ -71,7 +71,7 @@ paragraph, or drop a component to fit.
   `~/.cache/kagglehub/datasets/olistbr/brazilian-ecommerce/versions/2/`.
 - Contested or missing evidence: teach the disagreement; never resolve what the literature has not.
 - Citations in the exact form of the map's appendix; anything marked reported is "reported".
-- NEVER "draw" or "draws"; say the mechanism. Default to the English word; any Chinese term
+- Describe chance in plain words; say the mechanism. Default to the English word; any Chinese term
   carries its English in brackets.
 - Titles, widget ids and class names must not collide with siblings: avoid the h1s "Metrics, and
   the event spec", "Registry and what's next", "The data estate of a club", "The revenue model
